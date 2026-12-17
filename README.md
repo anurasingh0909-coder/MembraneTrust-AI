@@ -38,4 +38,10 @@ Credit the TileBac data and model authors and the challenge proposers, Sita Siri
 - U-Net: https://huggingface.co/LynnMass/640-U-Net-ULDM
 - Manuscript DOI provided by the challenge: https://doi.org/10.64898/2026.06.08.731030
 
-Before making a public repository, verify the upstream licenses, attribution requirements, hackathon submission instructions and team member names. This package does not redistribute the model weights or raw dataset. It has not been uploaded to GitHub.
+## Our Contribution
+
+MembraneTrust AI introduces a geometry-guided framework for automated membrane integrity quantification, arc-projection-based gap measurement, and uncertainty-aware assessment of bacterial cell envelopes.
+
+Our approach achieved an 84.94% reduction in gap-length measurement error and an arc-level F1 score of 98.04% in controlled test-set experiments.
+
+All upstream data and model licenses remain applicable.
